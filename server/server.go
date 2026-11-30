@@ -40,7 +40,7 @@ import (
 	"sync"
 	"time"
 
-	"go-kv-store/store"
+	"github.com/raykipkorir/go-kv-store/store"
 )
 
 // maxLine bounds the size of a single request line.

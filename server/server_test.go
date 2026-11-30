@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"go-kv-store/store"
+	"github.com/raykipkorir/go-kv-store/store"
 )
 
 func startServer(t *testing.T) string {

@@ -12,8 +12,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"go-kv-store/server"
-	"go-kv-store/store"
+	"github.com/raykipkorir/go-kv-store/server"
+	"github.com/raykipkorir/go-kv-store/store"
 )
 
 func main() {

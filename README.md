@@ -25,6 +25,13 @@ TTL name
 :30
 ```
 
+Or install the binary:
+
+```sh
+go install github.com/raykipkorir/go-kv-store/cmd/kvserver@latest
+kvserver -addr :6380
+```
+
 Flags:
 
 | Flag      | Default | Meaning               |
@@ -65,11 +72,16 @@ Send one command per line, with arguments separated by spaces. Command names are
 
 The `store` package has no networking code, so you can import it on its own:
 
+```sh
+go get github.com/raykipkorir/go-kv-store/store
+```
+
 ```go
 import (
+	"fmt"
 	"time"
 
-	"go-kv-store/store"
+	"github.com/raykipkorir/go-kv-store/store"
 )
 
 s := store.New(
